@@ -1,16 +1,29 @@
-# TaskCampus - Plan Técnico de Desarrollo
+# TaskCampus - Gestión de Tareas Académicas
 
 ## Descripción del Proyecto
 Sistema web para que un estudiante registre sus tareas académicas y controle su estado.
 
-## Fase de Backend (Python)
-- [ ] Tarea 1: Configurar entorno virtual e instalar framework FastAPI.
-- [ ] Tarea 2: Crear archivo tareas.json para persistencia de datos.
-- [ ] Tarea 3: Implementar endpoints GET y POST (Listar y Crear).
-- [ ] Tarea 4: Implementar endpoints PUT y DELETE (Actualizar y Eliminar).
-- [ ] Tarea 5: Implementar endpoint GET para el resumen estadístico.
+## Integrantes del grupo
+- Angel Loayza
 
-## Fase de Frontend (TypeScript)
-- [ ] Tarea 6: Inicializar proyecto con HTML, TypeScript y Tailwind.
-- [ ] Tarea 7: Crear interfaz de usuario (formulario y tabla).
-- [ ] Tarea 8: Implementar consumo de API REST usando fetch.
+## Instalación del Backend (Python)
+1. Ingresar a la carpeta del backend: `cd backend`
+2. Crear el entorno virtual: `python -m venv venv`
+3. Activar el entorno virtual: `.\venv\Scripts\activate`
+4. Instalar las dependencias: `pip install fastapi uvicorn pydantic`
+5. Ejecutar el servidor: `uvicorn main:app --reload`
+El backend estará disponible en http://127.0.0.1:8000
+
+## Instalación del Frontend (TypeScript)
+1. Ingresar a la carpeta del frontend: `cd frontend`
+2. Instalar los paquetes de Node: `npm install`
+3. Ejecutar el entorno de desarrollo: `npm run dev`
+El frontend estará disponible en el puerto indicado en la consola (por defecto http://localhost:5173).
+
+## Endpoints Disponibles
+- GET /tasks : Listar todas las tareas.
+- GET /tasks/{id} : Consultar una tarea específica.
+- POST /tasks : Crear una nueva tarea.
+- PUT /tasks/{id} : Actualizar una tarea existente.
+- DELETE /tasks/{id} : Eliminar una tarea.
+- GET /tasks/summary : Mostrar un resumen estadístico de las tareas.
