@@ -1,5 +1,8 @@
 # TaskCampus - Plan Técnico de Desarrollo
 
+## Descripción del Proyecto
+Sistema web para que un estudiante registre sus tareas académicas y controle su estado.
+
 ## Fase de Backend (Python)
 - [ ] Tarea 1: Configurar entorno virtual e instalar framework FastAPI.
 - [ ] Tarea 2: Crear archivo tareas.json para persistencia de datos.
