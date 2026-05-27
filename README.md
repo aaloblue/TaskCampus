@@ -27,3 +27,4 @@ El frontend estará disponible en el puerto indicado en la consola (por defecto 
 - PUT /tasks/{id} : Actualizar una tarea existente.
 - DELETE /tasks/{id} : Eliminar una tarea.
 - GET /tasks/summary : Mostrar un resumen estadístico de las tareas.
+Versión 1.0
